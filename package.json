@@ -1,0 +1,80 @@
+{
+  "name": "grant-portal-australia",
+  "version": "1.0.0",
+  "description": "Grant Portal Australia - Application System with Supabase & Stripe Integration",
+  "private": true,
+  "homepage": "https://apply.grantportal.io",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/grant-portal-australia.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/grant-portal-australia/issues"
+  },
+  "author": "Grant Portal Australia",
+  "license": "UNLICENSED",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "vercel-build": "npm run build",
+    "build-for-framer": "npm run build && node build-for-framer.js",
+    "check-dns": "nslookup apply.grantportal.io",
+    "test-deployment": "echo 'Testing deployment URLs:' && curl -I https://grantportal.io && curl -I https://apply.grantportal.io",
+    "deploy": "vercel --prod",
+    "deploy-preview": "vercel",
+    "prepare-deploy": "node prepare-for-vercel.js",
+    "validate": "node validate-deployment.js",
+    "lint": "echo 'Linting not configured yet'",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "lucide-react": "^0.263.1",
+    "recharts": "^2.8.0",
+    "@supabase/supabase-js": "^2.38.0",
+    "@stripe/stripe-js": "^2.1.11",
+    "sonner": "^1.4.3",
+    "react-hook-form": "^7.55.0",
+    "@hookform/resolvers": "^3.3.2",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.37",
+    "@types/react-dom": "^18.2.15",
+    "@vitejs/plugin-react": "^4.1.1",
+    "vite": "^4.5.0",
+    "typescript": "^5.2.2",
+    "tailwindcss": "^4.0.0-alpha.2"
+  },
+  "keywords": [
+    "grants",
+    "australia",
+    "funding",
+    "application",
+    "portal",
+    "supabase",
+    "stripe",
+    "notion",
+    "vercel",
+    "react",
+    "typescript"
+  ],
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
